@@ -1,13 +1,54 @@
 🌐 [Português (Brasil)](README.pt_BR.md) | [Español](README.es.md)
 
+<div align="center">
+
 # 🎮 Mona Mayhem
 
-**VS Code & GitHub Copilot CLI Workshop** — Build a GitHub Contribution Battle Arena
+### Build a GitHub Contribution Battle Arena with GitHub Copilot
 
-A workshop template for building a retro arcade-themed website with Astro that compares GitHub contribution graphs of two users. This is the **starting point** — you'll build the app step by step using GitHub Copilot.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Astro](https://img.shields.io/badge/Astro-v5-FF5D01?logo=astro&logoColor=white)](https://astro.build/)
+[![Node.js](https://img.shields.io/badge/Node.js-22+-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+
+A hands-on workshop where you use **GitHub Copilot** to build a retro arcade-themed battle arena that compares GitHub contribution graphs. Learn Copilot's most powerful features by actually shipping something cool.
+
+[🚀 Get Started](#-quick-start) · [📚 View Workshop](#-workshop) · [🌐 Live Docs](https://michaljankowskii.github.io/my-mona-mayhem/)
 
 ![Mona Mayhem Screenshot](https://github.com/user-attachments/assets/5eca79e2-cb9f-4e93-aa0d-23666ebde3b7)
 *What you'll build by the end of the workshop*
+
+</div>
+
+---
+
+## ✨ What You'll Build
+
+> Two developers enter. One contribution graph dominates. 🏆
+
+A retro-styled web app powered by Astro where two GitHub users battle it out based on their contribution history. You'll build the entire thing **step by step with GitHub Copilot** — from API calls to visual design to production polish.
+
+- 🔥 Head-to-head GitHub contribution graph comparison
+- 🕹️ Retro arcade aesthetic with Press Start 2P font
+- ⚡ Real-time data from GitHub's contribution API
+- 📱 Responsive design for any screen size
+
+---
+
+## 🎓 What You'll Learn
+
+This workshop teaches **7 powerful Copilot workflows** across two tracks:
+
+| Skill | What You Practice |
+|-------|------------------|
+| 🧠 Context Engineering | Writing effective instructions Copilot actually follows |
+| 🗺️ Planning Mode | Designing architecture before writing a single line |
+| 🤖 Agent Mode | Autonomous multi-file edits that actually ship |
+| 🎨 Design-First | Generating and iterating on visual themes |
+| ⚡ Parallel Work | Running background agents simultaneously |
+| 🔍 AI Code Review | Catching bugs and edge cases before they ship |
+| 🚀 Open Extensions | Pushing beyond the workshop with your own ideas |
+
+---
 
 ## 📚 Workshop
 
@@ -25,6 +66,10 @@ The workshop supports two tracks — follow the one that matches your preferred 
 | [04](workshop/04-design-vibes.md) | Design-First Theming | Visual design planning and implementation |
 | [05](workshop/05-polish.md) | Polish & Parallel Work | Parallelism, reviews, and quality passes |
 | [06](workshop/06-bonus.md) | Bonus & Extensions | Open-ended feature ideas and extra Copilot experiments |
+
+**Total time: ~60 minutes** · 7 parts
+
+---
 
 ## 🚀 Quick Start
 
